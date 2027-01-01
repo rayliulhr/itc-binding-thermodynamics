@@ -1,6 +1,6 @@
 # itckit: isothermal titration calorimetry (ITC) fitting and experimental design, benchmarked by Monte Carlo against known Kd, n and dH
 
-**[Try the interactive demo on Hugging Face](https://huggingface.co/spaces/rayliulhr/assay-signal-lab?project=itc-binding-thermodynamics).** Change the c-value to see how often simulated fits recover the known affinity within a factor of two.
+**[Try the interactive demo on Hugging Face](https://huggingface.co/spaces/rayliulhr/assay-signal-lab?project=itc-binding-thermodynamics).** Change the c-value to see how often simulated fits recover the known affinity within a factor of two. [Project entry on my website](https://hongruiliu.org/code.html#project-itc-binding-thermodynamics)
 
 Isothermal titration calorimetry gives K_d, stoichiometry (n) and enthalpy (dH) of a binding reaction in one experiment, and with them dG and the entropic term. Whether those numbers are trustworthy depends on the **Wiseman c value** (c = n [M] / K_d) and on the titration design, not only on the fit. `itckit` is a small tested Python library that:
 
